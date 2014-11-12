@@ -1,5 +1,21 @@
-# Version 0.1
+# 0.1
 
-- Posts creation and editing
+- Post editor with Markdown support
+- Basic theme
+- Basic authentication
+- SQLite support
 
-# Version 0.2
+# 0.2
+
+- Static pages generator
+- Custom themes
+
+# 0.3
+
+- Advanced authentication (i.e. multiple users with different permissions)
+- Post History
+
+# 0.4
+
+- Optional MySQL support
+- Custom Pages
