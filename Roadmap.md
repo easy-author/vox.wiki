@@ -17,5 +17,6 @@
 
 # 0.4
 
+- Update Post content by uploading Markdown file
 - Optional MySQL support
 - Custom Pages
