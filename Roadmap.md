@@ -20,3 +20,8 @@
 - Update Post content by uploading Markdown file
 - Optional MySQL support
 - Custom Pages
+
+# 0.5
+
+- Markdown live preview
+- Markdown easy editor (with shortcuts and everything else)
