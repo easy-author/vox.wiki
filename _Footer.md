@@ -1,0 +1,1 @@
+Vox is an open source project released under the terms of the [MIT](https://github.com/vox-project/vox/blob/develop/LICENSE) license.
